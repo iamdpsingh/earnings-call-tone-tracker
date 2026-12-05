@@ -1,0 +1,141 @@
+{
+  "$defs": {
+    "Close": {
+      "additionalProperties": false,
+      "properties": {
+        "at": {
+          "title": "At",
+          "type": "string"
+        },
+        "price": {
+          "gt": 0,
+          "title": "Price",
+          "type": "string"
+        }
+      },
+      "required": [
+        "at",
+        "price"
+      ],
+      "title": "Close",
+      "type": "object"
+    },
+    "Sentence": {
+      "additionalProperties": false,
+      "properties": {
+        "text": {
+          "maxLength": 4000,
+          "minLength": 1,
+          "title": "Text",
+          "type": "string"
+        },
+        "positive": {
+          "ge": 0,
+          "le": 1,
+          "title": "Positive",
+          "type": "string"
+        },
+        "neutral": {
+          "ge": 0,
+          "le": 1,
+          "title": "Neutral",
+          "type": "string"
+        },
+        "negative": {
+          "ge": 0,
+          "le": 1,
+          "title": "Negative",
+          "type": "string"
+        }
+      },
+      "required": [
+        "text",
+        "positive",
+        "neutral",
+        "negative"
+      ],
+      "title": "Sentence",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "issuer": {
+      "maxLength": 120,
+      "minLength": 1,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:/-]*$",
+      "title": "Issuer",
+      "type": "string"
+    },
+    "executive": {
+      "maxLength": 120,
+      "minLength": 1,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:/-]*$",
+      "title": "Executive",
+      "type": "string"
+    },
+    "period_end": {
+      "title": "Period End",
+      "type": "string"
+    },
+    "call_at": {
+      "title": "Call At",
+      "type": "string"
+    },
+    "section": {
+      "enum": [
+        "prepared",
+        "qa"
+      ],
+      "title": "Section",
+      "type": "string"
+    },
+    "language": {
+      "const": "en",
+      "title": "Language",
+      "type": "string"
+    },
+    "model_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Model Sha256",
+      "type": "string"
+    },
+    "tokenizer_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Tokenizer Sha256",
+      "type": "string"
+    },
+    "sentences": {
+      "items": {
+        "$ref": "#/$defs/Sentence"
+      },
+      "maxItems": 500,
+      "minItems": 1,
+      "title": "Sentences",
+      "type": "array"
+    },
+    "trailing_closes": {
+      "items": {
+        "$ref": "#/$defs/Close"
+      },
+      "maxItems": 21,
+      "minItems": 21,
+      "title": "Trailing Closes",
+      "type": "array"
+    }
+  },
+  "required": [
+    "issuer",
+    "executive",
+    "period_end",
+    "call_at",
+    "section",
+    "language",
+    "model_sha256",
+    "tokenizer_sha256",
+    "sentences",
+    "trailing_closes"
+  ],
+  "title": "Call",
+  "type": "object"
+}

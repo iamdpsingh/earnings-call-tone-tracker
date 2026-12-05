@@ -1,0 +1,21 @@
+{
+  ".github/workflows/checks.yml": "56ac998a3ca4a837e081de1ac58965476c27e0062262900dde4a62d35208f2af",
+  ".python-version": "7b55f8e67b5623c4bef3fa691288da9437d79d3aba156de48d481db32ac7d16d",
+  "examples/MANIFEST.json": "2bcb666ae9188d8de6b0fa657d37ecc3ef5e78f5654667b5d8ade71fcb06e020",
+  "examples/policy.json": "45ec9c74dc4ebf874741f8894564c35fd99bf3d8d41d78ebf3652609fe996f0c",
+  "examples/request.json": "1e0e0119e678f0de27156e247e1bab79be99785bac4c21eb5f7cd1e624312fdd",
+  "pyproject.toml": "bd9f7e6d97e3875dee9a5022027f69b02a3658baa0ea05e6cb10e5ec228bc8df",
+  "schemas/options-v1.json": "da32ea98dff8901ea1e5eda6fea0b61736003c5506a500fefc0460a4e696f805",
+  "schemas/payload-v1.json": "2572e46d07ef93d9590ed544d7aa5bdad8260d0dbf35d3bf680d8d558b9a15a8",
+  "schemas/policy-v1.json": "d7d649742f2817cdb6c7baf23fed8885dc9e102ad12fdfe90a3500237cca9f7c",
+  "schemas/request-v1.json": "f59cb9f8489ac257c898c73e90c3895fc674a51b79bd0dae02e650aeffbc6f65",
+  "schemas/result-v1.json": "97a57e593fca4a42ac0fa747a30111cc9a0b29e09554465e38ef97d72d5e6349",
+  "src/av_earnings_call_tone_tracker/__init__.py": "c7c6d7096a5b35d9739c2e88193ecf04deb0738cf302c1a6428997139534f1de",
+  "src/av_earnings_call_tone_tracker/__main__.py": "6da65ed907d18687243347385da8631199efc3450a9b5628b03ddfb3647978a7",
+  "src/av_earnings_call_tone_tracker/boundary.py": "fe19ea2ed528286bc997575a868fdcfbc5b510b4ce5e0aa030c0cbf87c82e193",
+  "src/av_earnings_call_tone_tracker/engine.py": "4299085a88504d2246d75a41802ede88510a0b6add9c2a4f8c90f811374ecde1",
+  "tests/conftest.py": "51343b85578d8f51a88f920463f217d9d82d712767f43bbf02d7e7047c8cd17e",
+  "tests/test_boundary.py": "320e486f910ba6313ec9ab714d2245d9a8b6e6551d9d875e36b4148a29543cfe",
+  "tests/test_engine.py": "fb75b1f91de338ee5585eb871a7f7b0abfd54d9c804ddeb9d55e4c706cfee37f",
+  "uv.lock": "a50cceac00c31619358ed5601b764774458d8ca85e27e792f7b39c68c2f249d1"
+}

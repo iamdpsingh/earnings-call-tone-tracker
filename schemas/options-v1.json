@@ -1,0 +1,30 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "model_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Model Sha256",
+      "type": "string"
+    },
+    "tokenizer_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Tokenizer Sha256",
+      "type": "string"
+    },
+    "section": {
+      "default": "prepared",
+      "enum": [
+        "prepared",
+        "qa"
+      ],
+      "title": "Section",
+      "type": "string"
+    }
+  },
+  "required": [
+    "model_sha256",
+    "tokenizer_sha256"
+  ],
+  "title": "Options",
+  "type": "object"
+}
