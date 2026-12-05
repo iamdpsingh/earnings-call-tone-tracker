@@ -3,7 +3,7 @@ from decimal import Decimal
 
 import pytest
 
-from av_earnings_call_tone_tracker.boundary import digest, execute
+from earnings_call_tone_tracker.boundary import digest, execute
 
 
 def calculate(sample, policy):

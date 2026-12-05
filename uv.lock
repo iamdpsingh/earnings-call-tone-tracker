@@ -12,7 +12,7 @@ wheels = [
 ]
 
 [[package]]
-name = "arthaventure-earnings-call-tone-tracker"
+name = "earnings-call-tone-tracker"
 version = "0.1.0"
 source = { editable = "." }
 dependencies = [
