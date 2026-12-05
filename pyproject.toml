@@ -19,6 +19,7 @@ LinkedIn = "https://in.linkedin.com/in/dhruvpratapsingh30"
 Portfolio = "https://iamdpsingh.vercel.app/"
 
 [project.scripts]
+earnings-call-tone-tracker-workspace = "earnings_call_tone_tracker.workspace:main"
 earnings-call-tone-tracker = "earnings_call_tone_tracker.boundary:main"
 
 [dependency-groups]
