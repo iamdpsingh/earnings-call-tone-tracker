@@ -45,3 +45,17 @@ Use an isolated `UV_PROJECT_ENVIRONMENT` for the Python 3.13 matrix. CI definiti
 4. Usable application: typed service boundary and accessible keyboard/mobile research UI with source drill-down, cutoff/freshness warnings, proper charts and export. Add API identity/entitlements and cache isolation before multi-user deployment. The initial Markdown/JSON reports do not close full UI acceptance.
 5. Operations: workload-specific performance/latency/cost targets, observed benchmarks on declared hardware/data sizes, structured redacted logs/traces, dependency/SBOM review and CI provenance, packaging/install checks, incident/backup/restore drills and deployment decisions. No production/security/scale certification follows from passing local tests.
 6. Combined platform: pin a tested release in financial-platform-context, validate actual producer-to-consumer contracts and map source identity, currency/unit/time/rights semantics for each owning domain. An eight-result research bundle is the initial verified boundary, not all-83 end-to-end completion. ArthaVenture integrates through its own explicit implementation task and retains deterministic execution/risk authority.
+
+## Local sentence inference
+
+The original command continues to compare externally supplied model receipts. For a local baseline, run the separate module on prepared or Q&A sentences that are already attributed to a named executive and section:
+
+```sh
+uv run --locked python -m earnings_call_tone_tracker.inference --file examples/local-inference.json --policy examples/policy.json --principal researcher
+```
+
+Each admitted record uses `sentence_texts` in place of `sentences`, `model_sha256` and `tokenizer_sha256`. The local English phrase model tokenizes the supplied text and applies short negation scope and longest-phrase matching. It reports individual matched cues and input evidence hashes. The code digest participates in model and tokenizer identities. Explicit rights and time cutoffs are checked before inference. The command requires no network, account or downloaded model weights.
+
+The output score is the mean signed lexical vote, on a scale from -1 to 1. Votes are encoded as one-hot labels only for compatibility with the existing longitudinal calculation. Ties and negated cues are neutral. The baseline does not detect sarcasm, infer missing context, verify speaker attribution or produce calibrated probabilities. Corpus evaluation and comparison with a reviewed financial sentiment model remain separate release requirements. The example is project-owned synthetic data. Use only transcripts and historical closes you have rights to process.
+
+Run `uv run --locked pytest tests/test_inference.py` to verify clause handling, negation, distinct source receipts, access filtering, historical period comparison and CLI behavior.
