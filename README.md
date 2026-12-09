@@ -60,3 +60,7 @@ The repository, installable distribution, CLI and Python module use neutral name
 ## Durable private runs
 
 Formal platform component **88**; alias MDP-05. [Workspace guide](docs/WORKSPACE.md) covers private run history, actor-bound idempotency, integrity verification, retention/purge and signed backup/restore. [Current acceptance and remaining work](docs/FINTECH_ACCEPTANCE.md) distinguishes passing local checks from full-product qualification.
+
+## Local tone inference
+
+[Run the local finance phrase baseline](docs/SPEC.md#local-sentence-inference) on rights-cleared, attributed English text.
